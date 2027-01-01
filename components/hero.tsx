@@ -9,9 +9,9 @@ export function Hero() {
       </p>
       <h1
         id="hero-title"
-        className="font-serif text-5xl font-semibold leading-tight text-balance text-foreground md:text-7xl"
+        className="max-w-4xl font-serif text-4xl font-semibold leading-tight text-balance text-foreground md:text-6xl"
       >
-        L&amp;D Field Guide
+        Find the right L&amp;D framework, then learn how to use it.
       </h1>
       <p className="max-w-2xl text-lg leading-relaxed text-pretty text-muted-foreground md:text-xl">
         A practical reference library with 66 entries across seven topics. Each entry explains
