@@ -20,14 +20,6 @@ export const metadata: Metadata = {
   description:
     'A practical reference library for workplace learning and performance, with 66 entries across seven topics. Made by Jocelyn Jackson.',
   generator: 'v0.app',
-  icons: {
-    icon: [
-      { url: '/icon-light-32x32.png', media: '(prefers-color-scheme: light)' },
-      { url: '/icon-dark-32x32.png', media: '(prefers-color-scheme: dark)' },
-      { url: '/icon.svg', type: 'image/svg+xml' },
-    ],
-    apple: '/apple-icon.png',
-  },
 }
 
 export const viewport: Viewport = {
