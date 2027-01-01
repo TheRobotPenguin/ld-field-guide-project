@@ -2,7 +2,7 @@
 @import 'tw-animate-css';
 @import 'shadcn/tailwind.css';
 
-@custom-variant dark (&:is(.dark *));
+@custom-variant dark (@media (prefers-color-scheme: dark));
 
 @theme inline {
   --font-sans: var(--font-plex-sans), 'IBM Plex Sans', system-ui, sans-serif;
@@ -52,6 +52,30 @@
   --input: #dbe3df;
   --ring: #1d4a36;
   --radius: 0.5rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --background: #0f1a15;
+    --foreground: #e6eee9;
+    --card: #15231c;
+    --card-foreground: #e6eee9;
+    --popover: #15231c;
+    --popover-foreground: #e6eee9;
+    --primary: #8fcaa9;
+    --primary-foreground: #0f1a15;
+    --secondary: #1c2e25;
+    --secondary-foreground: #c4e0d0;
+    --muted: #1c2e25;
+    --muted-foreground: #a3b3ab;
+    --accent: #1c2e25;
+    --accent-foreground: #c4e0d0;
+    --destructive: #f97066;
+    --border: #25392f;
+    --input: #25392f;
+    --ring: #8fcaa9;
+  }
 }
 
 @layer base {

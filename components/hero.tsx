@@ -1,5 +1,5 @@
-import { ArrowUpRight } from 'lucide-react'
-import { GUIDE_URL, LINKEDIN_URL } from '@/lib/site'
+import { OpenGuideButton } from '@/components/open-guide-button'
+import { LINKEDIN_URL } from '@/lib/site'
 
 export function Hero() {
   return (
@@ -22,16 +22,7 @@ export function Hero() {
         compare options, and study how to use them in workplace learning and performance work.
       </p>
       <div className="flex flex-col items-start gap-4 sm:flex-row sm:items-center">
-        <a
-          href={GUIDE_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 rounded-md bg-primary px-6 py-3 text-base font-medium text-primary-foreground transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-        >
-          Open the L&amp;D Field Guide
-          <ArrowUpRight className="size-5" aria-hidden="true" />
-          <span className="sr-only">(opens in a new tab)</span>
-        </a>
+        <OpenGuideButton />
         <p className="text-sm text-muted-foreground">
           Made by{' '}
           <a

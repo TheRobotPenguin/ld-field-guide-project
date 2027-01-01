@@ -36,8 +36,11 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  colorScheme: 'light',
-  themeColor: '#1d4a36',
+  colorScheme: 'light dark',
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#1d4a36' },
+    { media: '(prefers-color-scheme: dark)', color: '#0f1a15' },
+  ],
 }
 
 export default function RootLayout({
