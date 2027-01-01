@@ -20,6 +20,18 @@ export const metadata: Metadata = {
   description:
     'A practical reference library for workplace learning and performance, with 66 entries across seven topics. Made by Jocelyn Jackson.',
   generator: 'v0.app',
+  openGraph: {
+    type: 'website',
+    title: 'L&D Field Guide',
+    description:
+      'A practical reference library for workplace learning and performance, with 66 entries across seven topics. Made by Jocelyn Jackson.',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'L&D Field Guide',
+    description:
+      'A practical reference library for workplace learning and performance, with 66 entries across seven topics. Made by Jocelyn Jackson.',
+  },
 }
 
 export const viewport: Viewport = {
