@@ -13,6 +13,7 @@ export function Hero() {
       >
         Find the right L&amp;D framework, then learn how to use it.
       </h1>
+      <p className="mt-3 text-sm text-muted-foreground">Now on GitHub: this page's code is public and versioned.</p>
       <p className="max-w-2xl text-lg leading-relaxed text-pretty text-muted-foreground md:text-xl">
         A practical reference library with 66 entries across seven topics. Each entry explains
         the concept with practical examples, diagrams, and academic references.
