@@ -11,7 +11,7 @@ export function Hero() {
         id="hero-title"
         className="max-w-4xl font-serif text-4xl font-semibold leading-tight text-balance text-foreground md:text-6xl"
       >
-        Find the right L&amp;D framework, then learn how to use it.
+        Find the right L&amp;D framework, then put it to work.
       </h1>
       <p className="mt-3 text-sm text-muted-foreground">Now on GitHub: this page's code is public and versioned.</p>
       <p className="max-w-2xl text-lg leading-relaxed text-pretty text-muted-foreground md:text-xl">
