@@ -7,7 +7,7 @@ export function SiteFooter() {
   return (
     <footer className="flex flex-col gap-4 border-t border-border py-10 text-sm text-muted-foreground md:flex-row md:items-center md:justify-between">
       <p>
-        Made by{' '}
+        Built with v0, run from my own terminal - Made by{' '}
         <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" className={linkClass}>
           Jocelyn Jackson
         </a>
