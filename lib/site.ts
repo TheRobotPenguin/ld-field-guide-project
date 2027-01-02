@@ -1,6 +1,6 @@
 export const GUIDE_URL = 'https://ld-field-guide-jo.snugpearl1024.chatgpt.site'
 export const LINKEDIN_URL = 'https://www.linkedin.com/in/jocelynvjackson/'
-export const PORTFOLIO_URL = 'https://sites.google.com/u.boisestate.edu/jocelynjackson'
+export const PORTFOLIO_URL = 'https://sites.google.com/u.boisestate.edu/jocelynjackson/work-samples/elearning/ld-field-guide'
 
 export const TOPICS = [
   'Instructional design',
